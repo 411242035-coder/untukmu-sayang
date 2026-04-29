@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untukmu ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #ffe6ea; /* Warna latar pink lembut */
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        /* Animasi berdetak untuk teks */
+        h1 {
+            color: #ff1493;
+            font-size: 3.5rem;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: heartbeat 1s infinite alternate;
+            margin-top: 10px;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
+        /* Ukuran bunga */
+        .flower {
+            width: 250px;
+            height: 250px;
+        }
+
+        /* Animasi bunga bergoyang perlahan */
+        .flower-container {
+            animation: sway 3s ease-in-out infinite alternate;
+            transform-origin: bottom center;
+        }
+
+        @keyframes sway {
+            0% { transform: rotate(-5deg); }
+            100% { transform: rotate(5deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flower-container">
+        <svg class="flower" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="48" y="55" width="4" height="45" fill="#2d6a4f"/>
+            <path d="M 48 75 Q 25 60 45 85" fill="#2d6a4f"/>
+            <path d="M 52 85 Q 75 70 55 95" fill="#2d6a4f"/>
+            
+            <circle cx="50" cy="25" r="15" fill="#ff4d6d"/>
+            <circle cx="32" cy="40" r="15" fill="#ff4d6d"/>
+            <circle cx="68" cy="40" r="15" fill="#ff4d6d"/>
+            <circle cx="38" cy="58" r="15" fill="#ff4d6d"/>
+            <circle cx="62" cy="58" r="15" fill="#ff4d6d"/>
+            
+            <circle cx="50" cy="43" r="12" fill="#ffb703"/>
+        </svg>
+    </div>
+
+    <h1>I LOVE U</h1>
+
+</body>
+</html>
